@@ -622,8 +622,10 @@ run the examples included with the libraries.
 
 ### Building with Bazel
 
-This library requires Bazel >= 7.0. We recommend using Bazel modules instead of
-WORKSPACE files. From the top-level directory, run the usual commands.
+This library requires Bazel >= 7.0 (>= 8.0 when using Bazel modules). Bazel
+`WORKSPACE` support is deprecated and planned for removal shortly after Bazel 10
+is released, which will also drop Bazel 7 support; please use Bazel modules
+(`MODULE.bazel`) instead. From the top-level directory, run the usual commands.
 
 ```shell
 bazel build //...
@@ -654,7 +656,7 @@ The binary artifacts, such as examples, will be placed in `cmake-out/`.
   [Foundational C++ Support Matrix][support-matrix].
   - Language Version (>= C++17).
   - Operating Systems: Windows, macOS, and Linux.
-  - Build Systems: Bazel (>= 7.0), CMake (>= 3.22).
+  - Build Systems: Bazel (>= 7.0; >= 8.0 for Bazel modules), CMake (>= 3.22).
   - Compilers: GCC (>= 7.5), Clang (>= 14.0.0), MSVC (>= 2022), Apple Clang (>=
     17).
 - This project uses dependencies described in

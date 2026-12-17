@@ -40,10 +40,13 @@ Central Registry. Part of the v3.x.y release series includes supporting the new
 [google-cloud-cpp](https://registry.bazel.build/modules/google_cloud_cpp) Bazel
 module which can be added to your `MODULE.bazel` file as a dependency.
 
-google-cloud-cpp will support WORKSPACE files until Bazel 8 reaches end of
-support (2027/12). However, some dependencies may stop supporting WORKSPACE
-files before then which will limit what dependency versions can be used via
-WORKSPACE.
+**Update:** Because newer versions of core dependencies (such as Abseil, gRPC,
+and Protobuf) are dropping `WORKSPACE` support in favor of Bzlmod,
+`google-cloud-cpp` now plans to remove `WORKSPACE` support shortly after Bazel
+10 is released, rather than waiting for Bazel 8 end of support (2027/12). Note
+that using the `google_cloud_cpp` Bazel module requires Bazel >= 8.0, so
+removing `WORKSPACE` will also drop Bazel 7 support. Please migrate to
+`MODULE.bazel` as described above.
 
 </details>
 

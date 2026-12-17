@@ -9,6 +9,10 @@ for details on updating existing applications using v1.x.y or v2.x.y.
 
 ## v3.16.0 - TBD
 
+### Deprecations
+
+- **Bazel `WORKSPACE` support:** Because newer versions of core dependencies (such as Abseil, gRPC, and Protobuf) are dropping `WORKSPACE` support in favor of Bzlmod, `google-cloud-cpp` plans to remove `WORKSPACE` support shortly after Bazel 10 is released. Please migrate to Bzlmod (`MODULE.bazel`) using the [`google_cloud_cpp`](https://registry.bazel.build/modules/google_cloud_cpp) module from the Bazel Central Registry. Note that using `google_cloud_cpp` as a Bazel module requires Bazel >= 8.0, so removing `WORKSPACE` will also drop Bazel 7 support.
+
 ## v3.15.0 - 2026-12
 
 ### New Libraries
